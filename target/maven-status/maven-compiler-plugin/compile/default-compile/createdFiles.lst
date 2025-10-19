@@ -1,0 +1,8 @@
+util\HibernateUtil.class
+entities\Salle.class
+dao\IDao.class
+services\SalleService.class
+services\MachineService.class
+test\Test.class
+com\aipulse\tp4\TP4.class
+entities\Machine.class
